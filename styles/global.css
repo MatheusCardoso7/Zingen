@@ -84,7 +84,7 @@ a:hover {
   background: var(--brand-gradient);
   --webkit-background-clip: text;
   background-clip: text;
-  color: trans;
+  color: transparent;
 }
 
 ul[role="list"] {
