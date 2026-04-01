@@ -53,11 +53,11 @@
   &::after {
     content: attr(aria-label);
     background: var(--btn-bg-color);
-    --webkit-background-clip: text;
+    -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
     z-index: 1;
-    position: absolute;
+    position: relative;
   }
 }
 
